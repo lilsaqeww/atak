@@ -78,7 +78,6 @@ namespace rpm8
             TbPopulation.Clear();
             TbCapital.Clear();
             TbCurrency.Clear();
-            TbName.Focus();
         }
         private void BtnShow_Click(object sender, RoutedEventArgs e)
         {
